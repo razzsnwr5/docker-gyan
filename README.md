@@ -39,10 +39,8 @@
 ## 📸 What You'll Find Here
 
 <p align="center">
-  <img src="https://docs.docker.com/get-started/images/docker.svg" alt="Docker Logo" width="150"/>
+  <img src="assets/docker-banner.svg" alt="Docker Gyan Banner" width="700"/>
 </p>
-
-> 💡 Add your own diagrams or screenshots in an `assets/` folder and link them here.
 
 ---
 
